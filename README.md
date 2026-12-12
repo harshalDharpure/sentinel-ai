@@ -8,6 +8,8 @@ An AI security and governance workbench. This local prototype demonstrates prede
 
 Run `python app.py` with Python 3.10 or newer, then open http://127.0.0.1:8003. Run `python -m unittest -v` to check the policy and local API. No external dependencies are required. The service binds only to localhost and must not be exposed publicly.
 
+The separate `api/case.py` Vercel function is prepared for a stateless demonstration using only the same predefined synthetic cases. It has not yet been verified in a public deployment and does not implement a complete public abuse-control system.
+
 ## Progress and evidence
 
 The demo runs only three predefined cases; it does not contact arbitrary targets. Authorization is an in-memory example, not real authentication or access enforcement. Email matching is incomplete and is not a PII protection guarantee. There is no persistent audit trail, model integration, evaluation of attack success rates, threat model, or production security review. No benchmark or public demo is claimed.

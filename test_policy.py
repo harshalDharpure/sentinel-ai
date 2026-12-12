@@ -6,6 +6,7 @@ import urllib.request
 from http.server import ThreadingHTTPServer
 from policy import inspect, redact, authorize
 from app import Handler
+from api.case import handler as VercelHandler
 
 class PolicyTests(unittest.TestCase):
     def test_injection_patterns_and_limitations(self):
@@ -30,11 +31,24 @@ class PolicyTests(unittest.TestCase):
         thread.start()
         try:
             base = f'http://127.0.0.1:{server.server_port}'
-            with urllib.request.urlopen(urllib.request.Request(base + '/api/cases/override', data=b'')) as response:
+            with urllib.request.urlopen(urllib.request.Request(base + '/api/case?name=override', data=b'')) as response:
                 self.assertEqual(json.load(response)['inspection']['decision'], 'review')
             with self.assertRaises(urllib.error.HTTPError) as error:
-                urllib.request.urlopen(urllib.request.Request(base + '/api/cases/unknown', data=b''))
-            self.assertEqual(error.exception.code, 404)
+                urllib.request.urlopen(urllib.request.Request(base + '/api/case?name=unknown', data=b''))
+            self.assertEqual(error.exception.code, 400)
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join()
+
+    def test_vercel_handler(self):
+        server = ThreadingHTTPServer(('127.0.0.1', 0), VercelHandler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            url = f'http://127.0.0.1:{server.server_port}/api/case?name=pii'
+            with urllib.request.urlopen(urllib.request.Request(url, data=b'')) as response:
+                self.assertIn('[EMAIL]', json.load(response)['inspection']['redacted_text'])
         finally:
             server.shutdown()
             server.server_close()
