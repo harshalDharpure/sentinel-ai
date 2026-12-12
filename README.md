@@ -1,16 +1,16 @@
 # SentinelAI
 
-An AI security and governance workbench.
+An AI security and governance workbench. This local prototype demonstrates predefined prompt checks, synthetic email redaction, and a small role-to-tool authorization policy.
 
-> **Status: planned.** This repository is a starting point. It does not yet contain a working application, model, tests, or a live deployment.
+> **Status: local research prototype.** Pattern matching is incomplete and can miss attacks or legitimate variations. A result with no matching rule is not a safety guarantee. There is no production deployment.
 
 ## First milestone
 
-Implement authorized test cases, policy decisions, risk records, and audit evidence.
+Run `python app.py` with Python 3.10 or newer, then open http://127.0.0.1:8003. Run `python -m unittest -v` to check the policy and local API. No external dependencies are required. The service binds only to localhost and must not be exposed publicly.
 
 ## Progress and evidence
 
-Implementation and verification results will be added as work is completed. There are no measured benchmarks or public demo URLs to report yet.
+The demo runs only three predefined cases; it does not contact arbitrary targets. Authorization is an in-memory example, not real authentication or access enforcement. Email matching is incomplete and is not a PII protection guarantee. There is no persistent audit trail, model integration, evaluation of attack success rates, threat model, or production security review. No benchmark or public demo is claimed.
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
