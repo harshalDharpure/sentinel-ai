@@ -1,8 +1,8 @@
-# SentinelAI
+# PromptShield AI — AI Security Checks
 
 An AI security and governance workbench. This local prototype demonstrates predefined prompt checks, synthetic email redaction, and a small role-to-tool authorization policy.
 
-> **Status: live research prototype.** Try the [SentinelAI demo](https://sentinel-ai-chi-five.vercel.app/). Pattern matching is incomplete and can miss attacks or legitimate variations. A result with no matching rule is not a safety guarantee.
+> **Status: live research prototype.** Try the [PromptShield AI — AI Security Checks demo](https://sentinel-ai-chi-five.vercel.app/). Pattern matching is incomplete and can miss attacks or legitimate variations. A result with no matching rule is not a safety guarantee.
 
 ## First milestone
 
@@ -23,21 +23,21 @@ The portfolio is live. Individual project repositories may be prototypes or plan
 
 ### Projects
 
-- [BankOS AI](https://github.com/harshalDharpure/bankos-ai)
-- [CreditMind](https://github.com/harshalDharpure/creditmind)
-- [FraudGraph](https://github.com/harshalDharpure/fraudgraph)
-- [DocuTrust](https://github.com/harshalDharpure/docutrust)
-- [OmniBank](https://github.com/harshalDharpure/omnibank)
-- [CoreBank Nexus](https://github.com/harshalDharpure/corebank-nexus)
-- [InferOS](https://github.com/harshalDharpure/inferos)
-- [ModelForge](https://github.com/harshalDharpure/modelforge)
-- [EvalOps](https://github.com/harshalDharpure/evalops)
-- [SentinelAI](https://github.com/harshalDharpure/sentinel-ai)
-- [SecureShip AI](https://github.com/harshalDharpure/secureship-ai)
-- [QualityGrid](https://github.com/harshalDharpure/qualitygrid)
-- [HealthGuard AI](https://github.com/harshalDharpure/healthguard-ai)
-- [FactoryBrain](https://github.com/harshalDharpure/factorybrain)
-- [EnterpriseMind](https://github.com/harshalDharpure/enterprisemind)
+- [BankFlow AI — Banking Workflow Assistant](https://github.com/harshalDharpure/bankos-ai)
+- [CreditRisk AI — Lending Risk Explorer](https://github.com/harshalDharpure/creditmind)
+- [FraudWatch AI — Transaction Monitoring](https://github.com/harshalDharpure/fraudgraph)
+- [DocuExtract AI — Document Field Extraction](https://github.com/harshalDharpure/docutrust)
+- [BankAssist AI — Banking FAQ & Support](https://github.com/harshalDharpure/omnibank)
+- [BankConnect AI — Transfer Recovery Simulator](https://github.com/harshalDharpure/corebank-nexus)
+- [ModelRoute AI — Inference Routing Simulator](https://github.com/harshalDharpure/inferos)
+- [ModelTrain AI — Model Training Playground](https://github.com/harshalDharpure/modelforge)
+- [EvalGuard AI — Response Evaluation](https://github.com/harshalDharpure/evalops)
+- [PromptShield AI — AI Security Checks](https://github.com/harshalDharpure/sentinel-ai)
+- [DeployGuard AI — Release Security Checks](https://github.com/harshalDharpure/secureship-ai)
+- [QualityGate AI — Release Readiness](https://github.com/harshalDharpure/qualitygrid)
+- [FallWatch AI — Wearable Impact Research](https://github.com/harshalDharpure/healthguard-ai)
+- [FactoryMonitor AI — Equipment Alert Simulator](https://github.com/harshalDharpure/factorybrain)
+- [WorkplaceSearch AI — Document Search](https://github.com/harshalDharpure/enterprisemind)
 
 ### Shared repositories
 
